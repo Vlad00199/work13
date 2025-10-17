@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+
+}
+.cv{
+    width: 100%;
+    background-color: rgb(137, 138, 138);
+    max-width: 20rem;
+}
+.header{
+    width: 100%;
+    background-color: rgb(3, 2, 2);
+    height: 5rem;
+}
+.red{
+display: flex;
+width: 100%;
+height: 100vh;
+}
+.black{
+    flex-direction: column;
+     width: 100%;
+     display: flex;
+}
+.white{
+    width: 100%;
+}
